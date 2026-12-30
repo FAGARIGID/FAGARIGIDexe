@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" class="dark">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FAGARIGID-EXE — PORTOFOLIO | PT KORODOI</title>
+    <title>FAGARIGID-EXE — PORTOFOLIO |</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {
@@ -37,9 +37,12 @@
         }
 
         @keyframes float3d {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: perspective(1100px) rotateX(2deg) rotateY(-4deg) translateY(0px);
             }
+
             50% {
                 transform: perspective(1100px) rotateX(-2deg) rotateY(4deg) translateY(-10px);
             }
@@ -54,6 +57,11 @@
                 0 30px 65px -20px rgba(0, 0, 0, 0.95);
         }
 
+        .photo-frame-3d:hover {
+            animation-play-state: paused;
+            transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px) scale(1.015);
+        }
+
         .reveal-3d {
             opacity: 0;
             transform: translate3d(0, 34px, -60px) rotateX(8deg);
@@ -66,6 +74,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .photo-frame-3d,
             .reveal-3d,
             .btn-3d {
@@ -82,16 +91,16 @@
     <div class="min-h-screen flex flex-col scene-3d">
         <header class="border-b border-neutral-800/90 sticky top-0 z-20 bg-neutral-950/90 backdrop-blur">
             <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-                <a href="{{ url('/') }}" class="mono text-sm tracking-wider font-semibold flex items-center gap-2.5 hover:translate-x-0.5 transition">
-                    <span class="inline-flex h-7 w-7 items-center justify-center border border-neutral-700 bg-neutral-900 text-xs shadow-[0_3px_0_0_rgba(255,255,255,0.12)]">KD</span>
+                <a href="{{ url('/') }}"
+                    class="mono text-sm tracking-wider font-semibold flex items-center gap-2.5 hover:translate-x-0.5 transition">
+                    <span
+                        class="inline-flex h-7 w-7 items-center justify-center border border-neutral-700 bg-neutral-900 text-xs shadow-[0_3px_0_0_rgba(255,255,255,0.12)]">EXE</span>
                     <span>FAGARIGID.exe</span>
                 </a>
                 <nav class="flex items-center gap-6 text-sm text-neutral-400">
                     <a href="{{ url('/') }}" class="text-white">Home</a>
-                    <a href="{{ url('/portofolio') }}" class="hover:text-white hover:-translate-y-0.5 transition">Portofolio</a>
-                    <a href="{{ url('/portofolio#stack') }}" class="hover:text-white hover:-translate-y-0.5 transition">Stack</a>
-                    <a href="{{ url('/portofolio#projects') }}" class="hover:text-white hover:-translate-y-0.5 transition">Projects</a>
-                    <a href="{{ url('/portofolio#korodoi') }}" class="hover:text-white hover:-translate-y-0.5 transition">PT KORODOI</a>
+                    <a href="{{ url('/portofolio') }}" class="hover:text-white hover:-translate-y-0.5 transition">MY
+                        PROJECT</a>
                 </nav>
             </div>
         </header>
@@ -101,17 +110,20 @@
                 <div class="grid md:grid-cols-12 gap-10 items-center">
                     <div class="md:col-span-7 scene-3d">
                         <p class="mono text-xs uppercase tracking-[0.22em] text-neutral-400 mb-4 reveal-3d">
-                            FAGARIGID.EXE • PT KORODOI
+                            FAGARIGID.EXE
                         </p>
                         <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white reveal-3d">
                             Muhammad Faridz Maulana
                         </h1>
                         <p class="mt-3 text-lg sm:text-xl text-neutral-400 reveal-3d">
-                            <span class="text-neutral-200 font-medium">FAGARIGID</span> — Developer • Programmer • Entrepreneur
+                            <span class="text-neutral-200 font-medium">FAGARIGID</span> — Developer • Programmer •
+                            Entrepreneur
                         </p>
                         <p class="mt-6 max-w-2xl text-neutral-300 leading-relaxed reveal-3d">
-                            S1 Teknik Informatika student at Universitas Islam Sumatera Barat. Building web applications,
-                            backend systems, database integrations, and co-founding <strong class="text-white">PT KORODOI
+                            S1 Teknik Informatika student at Universitas Islam Sumatera Barat. Building web
+                            applications,
+                            backend systems, database integrations, and co-founding <strong class="text-white">PT
+                                KORODOI
                                 (KD)</strong>
                             with Abdul Aziz.
                         </p>
@@ -128,11 +140,13 @@
                     </div>
 
                     <div class="md:col-span-5 reveal-3d">
-                        <div class="photo-frame-3d aspect-square w-full max-w-sm mx-auto border border-neutral-700/90 bg-neutral-900/60 overflow-hidden relative flex items-center justify-center">
+                        <div data-tilt="10"
+                            class="photo-frame-3d aspect-square w-full max-w-sm mx-auto border border-neutral-700/90 bg-neutral-900/60 overflow-hidden relative flex items-center justify-center">
                             <img src="{{ asset('images/profile.jpg') }}" alt="Muhammad Faridz Maulana"
                                 class="w-full h-full object-cover"
                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="hidden flex-col items-center justify-center text-center p-6 mono text-xs text-neutral-500">
+                            <div
+                                class="hidden flex-col items-center justify-center text-center p-6 mono text-xs text-neutral-500">
                                 <span>FOTO KAMU</span>
                                 <span class="mt-1 text-neutral-600">public/images/profile.jpg</span>
                             </div>
@@ -148,7 +162,7 @@
     </div>
 
     <script>
-        (function () {
+        (function() {
             const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             const reveals = document.querySelectorAll('.reveal-3d');
             if (prefersReduced || !('IntersectionObserver' in window)) {
@@ -161,8 +175,28 @@
                             observer.unobserve(entry.target);
                         }
                     });
-                }, { threshold: 0.12 });
+                }, {
+                    threshold: 0.12
+                });
                 reveals.forEach((el) => observer.observe(el));
+            }
+            if (!prefersReduced) {
+                document.querySelectorAll('[data-tilt]').forEach((el) => {
+                    const maxDeg = parseFloat(el.getAttribute('data-tilt')) || 7;
+                    el.addEventListener('mousemove', (e) => {
+                        const rect = el.getBoundingClientRect();
+                        const px = (e.clientX - rect.left) / rect.width - 0.5;
+                        const py = (e.clientY - rect.top) / rect.height - 0.5;
+                        el.style.setProperty('--ry', (px * maxDeg * 2).toFixed(2) + 'deg');
+                        el.style.setProperty('--rx', (-py * maxDeg * 2).toFixed(2) + 'deg');
+                        el.style.setProperty('--tz', '12px');
+                    });
+                    el.addEventListener('mouseleave', () => {
+                        el.style.removeProperty('--ry');
+                        el.style.removeProperty('--rx');
+                        el.style.removeProperty('--tz');
+                    });
+                });
             }
         })();
     </script>
