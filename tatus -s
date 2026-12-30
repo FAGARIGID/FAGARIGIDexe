@@ -1,0 +1,18 @@
+[33mcommit 55b7d8a93c52a736ce43311438bdc355db211c22[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: unknown <mfaridzmaulana27@gmail.com>
+Date:   Wed Dec 30 23:16:27 2026 +0700
+
+    refactor: keep welcome view focused on hero and portfolio CTA
+
+ resources/views/welcome.blade.php | 182 [32m+++++[m[31m-----------------------------------------------------------------------[m
+ 1 file changed, 12 insertions(+), 170 deletions(-)
+
+[33mcommit 19c534d083af84cfab4c6c10d5eb008c565e0cb0[m
+Author: unknown <mfaridzmaulana27@gmail.com>
+Date:   Wed Dec 30 23:15:02 2026 +0700
+
+    feat: split portfolio sections into /portofolio view
+
+ resources/views/portofolio.blade.php | 276 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ routes/web.php                       |   4 [32m++[m
+ 2 files changed, 280 insertions(+)
