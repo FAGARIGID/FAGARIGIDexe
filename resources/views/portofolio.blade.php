@@ -60,6 +60,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .reveal-3d,
             .tilt-3d,
             .btn-3d {
@@ -76,8 +77,10 @@
     <div class="min-h-screen flex flex-col scene-3d">
         <header class="border-b border-neutral-800/90 sticky top-0 z-20 bg-neutral-950/90 backdrop-blur">
             <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-                <a href="{{ url('/') }}" class="mono text-sm tracking-wider font-semibold flex items-center gap-2.5 hover:translate-x-0.5 transition">
-                    <span class="inline-flex h-7 w-7 items-center justify-center border border-neutral-700 bg-neutral-900 text-xs shadow-[0_3px_0_0_rgba(255,255,255,0.12)]">KD</span>
+                <a href="{{ url('/') }}"
+                    class="mono text-sm tracking-wider font-semibold flex items-center gap-2.5 hover:translate-x-0.5 transition">
+                    <span
+                        class="inline-flex h-7 w-7 items-center justify-center border border-neutral-700 bg-neutral-900 text-xs shadow-[0_3px_0_0_rgba(255,255,255,0.12)]">EXE</span>
                     <span>FAGARIGID.exe</span>
                 </a>
                 <nav class="flex items-center gap-6 text-sm text-neutral-400">
@@ -92,7 +95,8 @@
 
         <main class="flex-1">
             <!-- Header Bar -->
-            <section class="max-w-5xl mx-auto px-6 pt-12 pb-8 border-b border-neutral-900 flex flex-wrap items-center justify-between gap-4">
+            <section
+                class="max-w-5xl mx-auto px-6 pt-12 pb-8 border-b border-neutral-900 flex flex-wrap items-center justify-between gap-4">
                 <div>
                     <p class="mono text-xs uppercase tracking-[0.22em] text-neutral-400 reveal-3d">
                         SYSTEM ONLINE • 95–105+ WPM • LARAVEL &amp; BACKEND
@@ -139,23 +143,28 @@
                 <div class="reveal-3d">
                     <h2 class="mono text-xs uppercase tracking-widest text-neutral-400 mb-4">Education</h2>
                     <ul class="space-y-2.5 text-sm text-neutral-300">
-                        <li data-tilt="5" class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
+                        <li data-tilt="5"
+                            class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
                             <span class="text-neutral-500">University</span>
                             <span>Universitas Islam Sumatera Barat</span>
                         </li>
-                        <li data-tilt="5" class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
+                        <li data-tilt="5"
+                            class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
                             <span class="text-neutral-500">Senior High</span>
                             <span>MAN 3 Kota Padang</span>
                         </li>
-                        <li data-tilt="5" class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
+                        <li data-tilt="5"
+                            class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
                             <span class="text-neutral-500">Junior High</span>
                             <span>SMP Angkasa Lanud Sutan Sjahrir • SMP Al-Azhar</span>
                         </li>
-                        <li data-tilt="5" class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
+                        <li data-tilt="5"
+                            class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
                             <span class="text-neutral-500">Elementary</span>
                             <span>SD Negeri 005 Lubuk Baja, Batam</span>
                         </li>
-                        <li data-tilt="5" class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
+                        <li data-tilt="5"
+                            class="tilt-3d flex justify-between border border-neutral-900 bg-neutral-900/40 px-4 py-2.5">
                             <span class="text-neutral-500">Kindergarten</span>
                             <span>TK Hang Tuah, Batam</span>
                         </li>
@@ -170,24 +179,28 @@
                     <div data-tilt="8" class="tilt-3d reveal-3d border border-neutral-800 bg-neutral-900/30 p-5">
                         <div class="mono text-xs text-neutral-500 mb-2 depth-lift">LANGUAGES</div>
                         <p class="text-white font-medium depth-lift">PHP, Python, Lua, Java</p>
-                        <p class="mt-2 text-xs text-neutral-400 depth-lift">Backend APIs, automation scripts, and core OOP logic.</p>
+                        <p class="mt-2 text-xs text-neutral-400 depth-lift">Backend APIs, automation scripts, and core
+                            OOP logic.</p>
                     </div>
                     <div data-tilt="8" class="tilt-3d reveal-3d border border-neutral-800 bg-neutral-900/30 p-5">
                         <div class="mono text-xs text-neutral-500 mb-2 depth-lift">FRAMEWORKS</div>
                         <p class="text-white font-medium depth-lift">Laravel, CodeIgniter 3</p>
-                        <p class="mt-2 text-xs text-neutral-400 depth-lift">MVC architecture, routing, Blade views, and database integration.</p>
+                        <p class="mt-2 text-xs text-neutral-400 depth-lift">MVC architecture, routing, Blade views, and
+                            database integration.</p>
                     </div>
                     <div data-tilt="8" class="tilt-3d reveal-3d border border-neutral-800 bg-neutral-900/30 p-5">
                         <div class="mono text-xs text-neutral-500 mb-2 depth-lift">CLOUD &amp; DEPLOY</div>
                         <p class="text-white font-medium depth-lift">Vercel, InfinityFree, GitHub</p>
-                        <p class="mt-2 text-xs text-neutral-400 depth-lift">Serverless PHP deployments, Git workflows, and web hosting.</p>
+                        <p class="mt-2 text-xs text-neutral-400 depth-lift">Serverless PHP deployments, Git workflows,
+                            and web hosting.</p>
                     </div>
                 </div>
             </section>
 
             <!-- Projects -->
             <section id="projects" class="max-w-5xl mx-auto px-6 py-16 border-b border-neutral-900">
-                <h2 class="mono text-xs uppercase tracking-widest text-neutral-400 mb-6 reveal-3d">Repositories &amp; Builds</h2>
+                <h2 class="mono text-xs uppercase tracking-widest text-neutral-400 mb-6 reveal-3d">Repositories &amp;
+                    Builds</h2>
                 <div class="grid md:grid-cols-2 gap-4">
                     <a href="https://github.com/FAGARIGID/QRASANUSANTARA" target="_blank" rel="noopener" data-tilt="8"
                         class="tilt-3d reveal-3d block border border-neutral-800 bg-neutral-900/30 p-6 hover:border-neutral-500">
@@ -215,7 +228,8 @@
             <!-- PT KORODOI -->
             <section id="korodoi" class="max-w-5xl mx-auto px-6 py-16">
                 <div data-tilt="5" class="tilt-3d reveal-3d border border-neutral-800 bg-neutral-900/50 p-8">
-                    <div class="mono text-xs uppercase tracking-widest text-neutral-400 depth-lift">Business &amp; Entrepreneurship</div>
+                    <div class="mono text-xs uppercase tracking-widest text-neutral-400 depth-lift">Business &amp;
+                        Entrepreneurship</div>
                     <h2 class="mt-2 text-2xl font-bold text-white depth-lift">PT KORODOI (KD)</h2>
                     <p class="mt-3 text-neutral-300 leading-relaxed max-w-3xl depth-lift">
                         Started together with partner <strong class="text-white">Abdul Aziz</strong>. The name KORODOI
@@ -235,7 +249,7 @@
     </div>
 
     <script>
-        (function () {
+        (function() {
             const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             const reveals = document.querySelectorAll('.reveal-3d');
             if (prefersReduced || !('IntersectionObserver' in window)) {
@@ -248,7 +262,9 @@
                             observer.unobserve(entry.target);
                         }
                     });
-                }, { threshold: 0.12 });
+                }, {
+                    threshold: 0.12
+                });
                 reveals.forEach((el) => observer.observe(el));
             }
             if (!prefersReduced) {
