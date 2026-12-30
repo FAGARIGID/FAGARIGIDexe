@@ -142,7 +142,7 @@
                     <div class="md:col-span-5 reveal-3d">
                         <div data-tilt="10"
                             class="photo-frame-3d aspect-square w-full max-w-sm mx-auto border border-neutral-700/90 bg-neutral-900/60 overflow-hidden relative flex items-center justify-center">
-                            <img src="{{ asset('images/profile.jpg') }}" alt="Muhammad Faridz Maulana"
+                            <img src="{{ asset('images/profile.jpg?v=2') }}" alt="Muhammad Faridz Maulana"
                                 class="w-full h-full object-cover"
                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                             <div
