@@ -1,4 +1,48 @@
-# FAGARIGID.exe
+
+<div align="center">
+  <img src="./Fagarigid Error_ Hooded Hacker Glitch.png" width="100%" alt="FAGARIGID - Muhammad Faridz Maulana"/>
+</div>
+
+<div align="center">
+
+# 👾 HELLO, WELCOME TO MY WORLD! FAGARIGID.EXE
+
+[🌐 LIVE DEMO — VISIT MY WEBSITE](https://fagarigid-exe.vercel.app)
+---
+**I'm FAGARIGID — Muhammad Faridz Maulana**
+
+*Developer • Programmer • Entrepreneur*
+Learning, coding, and building something meaningful.
+</div>
+---
+
+## 👤 ABOUT ME
+
+| Information | Details |
+|:---|:---|
+| Full Name | Muhammad Faridz Maulana |
+| Nickname | FAGARIGID |
+| Birth | Batam, 27 December 2003 |
+| University | Universitas Islam Sumatera Barat |
+| Major | S1 Teknik Informatika |
+| Current Status | Student & Business Builder |
+
+---
+
+## 🎓 EDUCATION
+
+| Level | Institution |
+|:---|:---|
+| Kindergarten | TK Hang Tuah, Batam |
+| Elementary | SD Negeri 005 Lubuk Baja, Batam |
+| Junior High | SMP Al-Azhar, Batam |
+| Junior High | SMP Angkasa Lanud Sutan Sjahrir, Padang |
+| Senior High | MAN 3 Kota Padang |
+| University | Universitas Islam Sumatera Barat |
+
+---
+
+#
 
 > **SYSTEM ONLINE** • 95–105+ WPM • Laravel & Backend  
 > Entry point & deployment repository for **Muhammad Faridz Maulana (`FAGARIGID`)** — co-founder of **PT KORODOI (KD)** with **Abdul Aziz**.
