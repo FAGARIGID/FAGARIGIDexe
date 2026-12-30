@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FAGARIGID-EXE — PORTOFOLIO |</title>
+    <title>FAGARIGID-EXE Â· PORTOFOLIO |</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {
@@ -116,8 +116,7 @@
                             Muhammad Faridz Maulana
                         </h1>
                         <p class="mt-3 text-lg sm:text-xl text-neutral-400 reveal-3d">
-                            <span class="text-neutral-200 font-medium">FAGARIGID</span> — Developer • Programmer •
-                            Entrepreneur
+                            <span class="text-neutral-200 font-medium">FAGARIGID</span> Â· Developer Â· Programmer Â· Entrepreneur
                         </p>
                         <p class="mt-6 max-w-2xl text-neutral-300 leading-relaxed reveal-3d">
                             S1 Teknik Informatika student at Universitas Islam Sumatera Barat. Building web
@@ -142,7 +141,7 @@
                     <div class="md:col-span-5 reveal-3d">
                         <div data-tilt="10"
                             class="photo-frame-3d aspect-square w-full max-w-sm mx-auto border border-neutral-700/90 bg-neutral-900/60 overflow-hidden relative flex items-center justify-center">
-                            <img src="{{ asset('images/profile.jpg?v=2') }}" alt="Muhammad Faridz Maulana"
+                            <img src="{{ asset('images/profile.jpg?v=3') }}" alt="Muhammad Faridz Maulana"
                                 class="w-full h-full object-cover"
                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                             <div
@@ -157,7 +156,7 @@
         </main>
 
         <footer class="border-t border-neutral-900 py-6 text-center mono text-xs text-neutral-500">
-            FAGARIGID.exe — SYSTEM ONLINE • {{ date('Y') }}
+            FAGARIGID.exe Â· SYSTEM ONLINE Â· {{ date('Y') }}
         </footer>
     </div>
 
