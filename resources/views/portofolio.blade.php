@@ -213,7 +213,7 @@
                             Web application deployed on Vercel with serverless PHP routing.
                         </p>
                     </a>
-                    <a href="https://github.com/FAGARIGID/FAGARIGIDexe" target="_blank" rel="noopener"
+                    <a href="https://github.com/fagarigidexe/FAGARIGIDexe" target="_blank" rel="noopener"
                         data-tilt="8"
                         class="tilt-3d reveal-3d block border border-neutral-800 bg-neutral-900/30 p-6 hover:border-neutral-500">
                         <div class="flex items-center justify-between depth-lift">
