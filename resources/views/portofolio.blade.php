@@ -174,7 +174,7 @@
 
             <!-- Technical Stack -->
             <section id="stack" class="max-w-5xl mx-auto px-6 py-16 border-b border-neutral-900">
-                <h2 class="mono text-xs uppercase tracking-widest text-neutral-400 mb-6 reveal-3d">Technical Stack</h2>
+                <h2 class="mono text-xs uppercase tracking-widest text-neutral-400 mb-6 reveal-3d">MY SKILL</h2>
                 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     <div data-tilt="8" class="tilt-3d reveal-3d border border-neutral-800 bg-neutral-900/30 p-5">
                         <div class="mono text-xs text-neutral-500 mb-2 depth-lift">LANGUAGES</div>
