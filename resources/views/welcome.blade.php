@@ -1,10 +1,10 @@
-ï»¿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="dark">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FAGARIGID-EXE â€” PORTOFOLIO |</title>
+    <title>FAGARIGID-EXE — PORTOFOLIO |</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {
@@ -116,7 +116,7 @@
                             Muhammad Faridz Maulana
                         </h1>
                         <p class="mt-3 text-lg sm:text-xl text-neutral-400 reveal-3d">
-                            <span class="text-neutral-200 font-medium">FAGARIGID</span> â€” Developer â€¢ Programmer â€¢
+                            <span class="text-neutral-200 font-medium">FAGARIGID</span> — Developer • Programmer •
                             Entrepreneur
                         </p>
                         <p class="mt-6 max-w-2xl text-neutral-300 leading-relaxed reveal-3d">
@@ -128,9 +128,9 @@
                             with Abdul Aziz.
                         </p>
                         <div class="mt-8 flex flex-wrap gap-3 reveal-3d">
-                            <a href="https://github.com/FAGARIGID" target="_blank" rel="noopener"
+                            <a href="https://github.com/fagarigidexe" target="_blank" rel="noopener"
                                 class="btn-3d px-5 py-2.5 bg-white text-neutral-950 text-sm font-semibold hover:bg-neutral-200">
-                                GitHub @FAGARIGID
+                                GitHub @fagarigidexe
                             </a>
                             <a href="{{ url('/portofolio') }}"
                                 class="btn-3d px-5 py-2.5 border border-neutral-700 text-neutral-200 text-sm hover:border-neutral-400 bg-neutral-950">
@@ -157,7 +157,7 @@
         </main>
 
         <footer class="border-t border-neutral-900 py-6 text-center mono text-xs text-neutral-500">
-            FAGARIGID.exe â€” SYSTEM ONLINE â€¢ {{ date('Y') }}
+            FAGARIGID.exe — SYSTEM ONLINE • {{ date('Y') }}
         </footer>
     </div>
 
